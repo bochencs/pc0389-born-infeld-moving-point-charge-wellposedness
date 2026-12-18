@@ -1,0 +1,23 @@
+=== Lean 4.35.0 (-DwarningAsError=true) on PC0389.lean ===
+'BornInfeld.calibration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BornInfeld.flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BornInfeld.particle_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BornInfeld.negative_mass_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Python offline verifier (python3 -I -B verify_pc0389.py) ===
+PASS Lagrange identity
+PASS Poynting vector
+PASS stress symmetry
+PASS stress decomposition
+PASS moving surface flux
+PASS limiting stress identity
+PASS limiting support value
+PASS limiting force direction
+PASS profile Hamiltonian
+PASS profile electric field
+PASS profile magnetic field
+PASS magnetic tangency
+PASS magnetic squares
+PASS electric squares
+PASS inverse gamma gap
+PASS frozen Hessian squares
